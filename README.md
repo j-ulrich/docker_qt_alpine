@@ -1,6 +1,6 @@
 # Dockerfile: Alpine Qt 6.6
 
-Dockerfile for creating images for building and automated testing of Qt 6 applications.
+Docker image for building and automated testing of Qt 6 applications.
 
 Image configuration:
 - Alpine 3.19
