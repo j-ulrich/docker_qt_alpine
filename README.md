@@ -5,7 +5,7 @@ Docker image for building and automated testing of Qt 6 applications.
 Image configuration:
 - Alpine 3.23
 - Python 3.12.16
-- Qt 6.10.1
+- Qt 6.10.3
 	- qmake6
 	- qt6-base-dev
 	- qt6-base-dev-tools
