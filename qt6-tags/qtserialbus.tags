@@ -1,5 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
+    <compound kind="namespace">
+        <name>QtCanBus</name>
+        <filename>qtcanbus.html</filename>
+        <member kind="enumeration">
+            <name>DataFormat</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>SignedInteger</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>UnsignedInteger</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Float</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Double</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>AsciiString</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataFormat-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>DataSource</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataSource-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>Payload</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataSource-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>FrameId</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>DataSource-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>MultiplexState</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>None</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MultiplexorSwitch</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>MultiplexedSignal</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>SwitchAndSignal</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>MultiplexState-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>UniqueId</name>
+            <anchorfile>qtcanbus.html</anchorfile>
+            <anchor>UniqueId-enum</anchor>
+        </member>
+    </compound>
     <compound kind="class">
         <name>QCanBus</name>
         <filename>qcanbus.html</filename>
@@ -23,6 +113,13 @@
             <name>availableDevices</name>
             <anchorfile>qcanbus.html</anchorfile>
             <anchor>availableDevices</anchor>
+            <arglist>(QString *errorMessage) const const</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>QList&lt;QCanBusDeviceInfo&gt;</type>
+            <name>availableDevices</name>
+            <anchorfile>qcanbus.html</anchorfile>
+            <anchor>availableDevices-1</anchor>
             <arglist>(const QString &amp;plugin, QString *errorMessage) const const</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -241,7 +338,7 @@
             <type></type>
             <name>QCanBusDevice</name>
             <anchorfile>qcanbusdevice.html</anchorfile>
-            <anchor>QCanBusDevice-1</anchor>
+            <anchor>QCanBusDevice</anchor>
             <arglist>(QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="virtual" static="no">
@@ -520,14 +617,14 @@
             <name>operator!=</name>
             <anchorfile>qcanbusdevice-filter.html</anchorfile>
             <anchor>operator-not-eq</anchor>
-            <arglist>(const Filter &amp;a, const Filter &amp;b)</arglist>
+            <arglist>(const QCanBusDevice::Filter &amp;a, const QCanBusDevice::Filter &amp;b)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>bool</type>
             <name>operator==</name>
             <anchorfile>qcanbusdevice-filter.html</anchorfile>
             <anchor>operator-eq-eq</anchor>
-            <arglist>(const Filter &amp;a, const Filter &amp;b)</arglist>
+            <arglist>(const QCanBusDevice::Filter &amp;a, const QCanBusDevice::Filter &amp;b)</arglist>
         </member>
         <member kind="typedef" type="QCanBusDevice::Filter::FormatFilter">
             <name>FormatFilters</name>
@@ -543,15 +640,22 @@
             <type>QCanBusDeviceInfo &amp;</type>
             <name>operator=</name>
             <anchorfile>qcanbusdeviceinfo.html</anchorfile>
-            <anchor>operator-eq-1</anchor>
+            <anchor>operator-eq</anchor>
             <arglist>(QCanBusDeviceInfo &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QCanBusDeviceInfo &amp;</type>
             <name>operator=</name>
             <anchorfile>qcanbusdeviceinfo.html</anchorfile>
-            <anchor>operator-eq</anchor>
+            <anchor>operator-eq-1</anchor>
             <arglist>(const QCanBusDeviceInfo &amp;other)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>QCanBusDeviceInfo</name>
+            <anchorfile>qcanbusdeviceinfo.html</anchorfile>
+            <anchor>QCanBusDeviceInfo</anchor>
+            <arglist>(QCanBusDeviceInfo &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
@@ -783,14 +887,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qcanbusframe.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;out, const QCanBusFrame &amp;frame)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDataStream &amp;</type>
             <name>operator&gt;&gt;</name>
             <anchorfile>qcanbusframe.html</anchorfile>
-            <anchor>operator-gt-gt-1</anchor>
+            <anchor>operator-gt-gt</anchor>
             <arglist>(QDataStream &amp;in, QCanBusFrame &amp;frame)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -953,12 +1057,18 @@
             <anchor>FrameError-enum</anchor>
             <arglist></arglist>
         </member>
+        <member kind="typedef" type="">
+            <name>FrameId</name>
+            <anchorfile>qcanbusframe.html</anchorfile>
+            <anchor>FrameId-typedef</anchor>
+            <arglist></arglist>
+        </member>
     </compound>
     <compound kind="class">
         <name>QCanBusFrame::TimeStamp</name>
         <filename>qcanbusframe-timestamp.html</filename>
         <member kind="function" protection="public" virtualness="non" static="yes">
-            <type>TimeStamp</type>
+            <type>QCanBusFrame::TimeStamp</type>
             <name>fromMicroSeconds</name>
             <anchorfile>qcanbusframe-timestamp.html</anchorfile>
             <anchor>fromMicroSeconds</anchor>
@@ -1039,6 +1149,13 @@
             <anchorfile>qcandbcfileparser.html</anchorfile>
             <anchor>parse-1</anchor>
             <arglist>(const QStringList &amp;fileNames)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>bool</type>
+            <name>parseData</name>
+            <anchorfile>qcandbcfileparser.html</anchorfile>
+            <anchor>parseData</anchor>
+            <arglist>(QStringView data)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
@@ -1243,14 +1360,14 @@
             <type>QCanMessageDescription &amp;</type>
             <name>operator=</name>
             <anchorfile>qcanmessagedescription.html</anchorfile>
-            <anchor>operator-eq-1</anchor>
+            <anchor>operator-eq</anchor>
             <arglist>(QCanMessageDescription &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QCanMessageDescription &amp;</type>
             <name>operator=</name>
             <anchorfile>qcanmessagedescription.html</anchorfile>
-            <anchor>operator-eq</anchor>
+            <anchor>operator-eq-1</anchor>
             <arglist>(const QCanMessageDescription &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1264,14 +1381,14 @@
             <type></type>
             <name>QCanMessageDescription</name>
             <anchorfile>qcanmessagedescription.html</anchorfile>
-            <anchor>QCanMessageDescription-2</anchor>
+            <anchor>QCanMessageDescription-1</anchor>
             <arglist>(QCanMessageDescription &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QCanMessageDescription</name>
             <anchorfile>qcanmessagedescription.html</anchorfile>
-            <anchor>QCanMessageDescription-1</anchor>
+            <anchor>QCanMessageDescription-2</anchor>
             <arglist>(const QCanMessageDescription &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1402,14 +1519,14 @@
             <type>QCanSignalDescription &amp;</type>
             <name>operator=</name>
             <anchorfile>qcansignaldescription.html</anchorfile>
-            <anchor>operator-eq-1</anchor>
+            <anchor>operator-eq</anchor>
             <arglist>(QCanSignalDescription &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QCanSignalDescription &amp;</type>
             <name>operator=</name>
             <anchorfile>qcansignaldescription.html</anchorfile>
-            <anchor>operator-eq</anchor>
+            <anchor>operator-eq-1</anchor>
             <arglist>(const QCanSignalDescription &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1423,14 +1540,14 @@
             <type></type>
             <name>QCanSignalDescription</name>
             <anchorfile>qcansignaldescription.html</anchorfile>
-            <anchor>QCanSignalDescription-2</anchor>
+            <anchor>QCanSignalDescription-1</anchor>
             <arglist>(QCanSignalDescription &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QCanSignalDescription</name>
             <anchorfile>qcansignaldescription.html</anchorfile>
-            <anchor>QCanSignalDescription-1</anchor>
+            <anchor>QCanSignalDescription-2</anchor>
             <arglist>(const QCanSignalDescription &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1709,14 +1826,14 @@
             <type>QCanUniqueIdDescription &amp;</type>
             <name>operator=</name>
             <anchorfile>qcanuniqueiddescription.html</anchorfile>
-            <anchor>operator-eq-1</anchor>
+            <anchor>operator-eq</anchor>
             <arglist>(QCanUniqueIdDescription &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QCanUniqueIdDescription &amp;</type>
             <name>operator=</name>
             <anchorfile>qcanuniqueiddescription.html</anchorfile>
-            <anchor>operator-eq</anchor>
+            <anchor>operator-eq-1</anchor>
             <arglist>(const QCanUniqueIdDescription &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1730,14 +1847,14 @@
             <type></type>
             <name>QCanUniqueIdDescription</name>
             <anchorfile>qcanuniqueiddescription.html</anchorfile>
-            <anchor>QCanUniqueIdDescription-2</anchor>
+            <anchor>QCanUniqueIdDescription-1</anchor>
             <arglist>(QCanUniqueIdDescription &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QCanUniqueIdDescription</name>
             <anchorfile>qcanuniqueiddescription.html</anchorfile>
-            <anchor>QCanUniqueIdDescription-1</anchor>
+            <anchor>QCanUniqueIdDescription-2</anchor>
             <arglist>(const QCanUniqueIdDescription &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1956,14 +2073,14 @@
             <type></type>
             <name>QModbusDataUnit</name>
             <anchorfile>qmodbusdataunit.html</anchorfile>
-            <anchor>QModbusDataUnit-3</anchor>
+            <anchor>QModbusDataUnit-2</anchor>
             <arglist>(QModbusDataUnit::RegisterType type, int address, const QList&lt;quint16&gt; &amp;data)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QModbusDataUnit</name>
             <anchorfile>qmodbusdataunit.html</anchorfile>
-            <anchor>QModbusDataUnit-2</anchor>
+            <anchor>QModbusDataUnit-3</anchor>
             <arglist>(QModbusDataUnit::RegisterType type, int address, quint16 size)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -2783,14 +2900,14 @@
             <type>QDataStream &amp;</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qmodbuspdu.html</anchorfile>
-            <anchor>operator-lt-lt-1</anchor>
+            <anchor>operator-lt-lt</anchor>
             <arglist>(QDataStream &amp;stream, const QModbusPdu &amp;pdu)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QDebug</type>
             <name>operator&lt;&lt;</name>
             <anchorfile>qmodbuspdu.html</anchorfile>
-            <anchor>operator-lt-lt</anchor>
+            <anchor>operator-lt-lt-1</anchor>
             <arglist>(QDebug debug, const QModbusPdu &amp;pdu)</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="non" static="no">
@@ -2811,14 +2928,14 @@
             <type></type>
             <name>QModbusPdu</name>
             <anchorfile>qmodbuspdu.html</anchorfile>
-            <anchor>QModbusPdu-1</anchor>
+            <anchor>QModbusPdu-2</anchor>
             <arglist>(QModbusPdu::FunctionCode code, const QByteArray &amp;data)</arglist>
         </member>
         <member kind="function" protection="protected" virtualness="non" static="no">
             <type></type>
             <name>QModbusPdu</name>
             <anchorfile>qmodbuspdu.html</anchorfile>
-            <anchor>QModbusPdu-2</anchor>
+            <anchor>QModbusPdu-1</anchor>
             <arglist>(const QModbusPdu &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -3033,14 +3150,14 @@
             <type></type>
             <name>QModbusRequest</name>
             <anchorfile>qmodbusrequest.html</anchorfile>
-            <anchor>QModbusRequest-3</anchor>
+            <anchor>QModbusRequest-2</anchor>
             <arglist>(QModbusPdu::FunctionCode code, Args... data)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QModbusRequest</name>
             <anchorfile>qmodbusrequest.html</anchorfile>
-            <anchor>QModbusRequest-2</anchor>
+            <anchor>QModbusRequest-3</anchor>
             <arglist>(QModbusPdu::FunctionCode code, const QByteArray &amp;data)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -3100,14 +3217,14 @@
             <type></type>
             <name>QModbusResponse</name>
             <anchorfile>qmodbusresponse.html</anchorfile>
-            <anchor>QModbusResponse-3</anchor>
+            <anchor>QModbusResponse-2</anchor>
             <arglist>(QModbusPdu::FunctionCode code, Args... data)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QModbusResponse</name>
             <anchorfile>qmodbusresponse.html</anchorfile>
-            <anchor>QModbusResponse-2</anchor>
+            <anchor>QModbusResponse-3</anchor>
             <arglist>(QModbusPdu::FunctionCode code, const QByteArray &amp;data)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -3538,96 +3655,6 @@
             <anchorfile>qmodbustcpserver.html</anchorfile>
             <anchor>dtor.QModbusTcpServer</anchor>
             <arglist>()</arglist>
-        </member>
-    </compound>
-    <compound kind="namespace">
-        <name>QtCanBus</name>
-        <filename>qtcanbus.html</filename>
-        <member kind="enumeration">
-            <name>DataFormat</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>SignedInteger</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>UnsignedInteger</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Float</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Double</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>AsciiString</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataFormat-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>DataSource</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataSource-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>Payload</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataSource-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>FrameId</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>DataSource-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>MultiplexState</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>None</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>MultiplexorSwitch</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>MultiplexedSignal</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>SwitchAndSignal</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>MultiplexState-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>UniqueId</name>
-            <anchorfile>qtcanbus.html</anchorfile>
-            <anchor>UniqueId-enum</anchor>
         </member>
     </compound>
 </tagfile>

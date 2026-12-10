@@ -1,0 +1,1 @@
+docker build -t julrich/docker_qt_alpine:latest --pull .

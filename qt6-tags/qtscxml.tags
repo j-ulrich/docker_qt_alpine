@@ -1,19 +1,86 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
-    <compound kind="class">
-        <name>QtScxml.EventConnection</name>
-        <filename>qml-qtscxml-eventconnection.html</filename>
-        <member kind="function" protection="public" virtualness="non" static="no">
-            <type></type>
-            <name>occurred</name>
-            <anchorfile>qml-qtscxml-eventconnection.html</anchorfile>
-            <anchor>occurred-signal</anchor>
-            <arglist>(event)</arglist>
+    <compound kind="namespace">
+        <name>QScxmlExecutableContent</name>
+        <filename>qscxmlexecutablecontent.html</filename>
+        <class>QScxmlExecutableContent::AssignmentInfo</class>
+        <class>QScxmlExecutableContent::EvaluatorInfo</class>
+        <class>QScxmlExecutableContent::ForeachInfo</class>
+        <class>QScxmlExecutableContent::InvokeInfo</class>
+        <class>QScxmlExecutableContent::ParameterInfo</class>
+        <member kind="enumeration">
+            <name>anonymous</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>anonymous-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>NoContainer</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>anonymous-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>NoString</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>anonymous-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>NoInstruction</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>anonymous-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>NoEvaluator</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>anonymous-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>ContainerId</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>ContainerId-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>EvaluatorId</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>EvaluatorId-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>InstructionId</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>InstructionId-typedef</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="typedef" type="">
+            <name>StringId</name>
+            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
+            <anchor>StringId-typedef</anchor>
+            <arglist></arglist>
         </member>
     </compound>
     <compound kind="class">
-        <name>QtScxml.InvokedServices</name>
-        <filename>qml-qtscxml-invokedservices.html</filename>
+        <name>QScxmlExecutableContent::AssignmentInfo</name>
+        <filename>qscxmlexecutablecontent-assignmentinfo.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QScxmlExecutableContent::EvaluatorInfo</name>
+        <filename>qscxmlexecutablecontent-evaluatorinfo.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QScxmlExecutableContent::ForeachInfo</name>
+        <filename>qscxmlexecutablecontent-foreachinfo.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QScxmlExecutableContent::InvokeInfo</name>
+        <filename>qscxmlexecutablecontent-invokeinfo.html</filename>
+    </compound>
+    <compound kind="class">
+        <name>QScxmlExecutableContent::ParameterInfo</name>
+        <filename>qscxmlexecutablecontent-parameterinfo.html</filename>
     </compound>
     <compound kind="class">
         <name>QScxmlCompiler</name>
@@ -335,7 +402,7 @@
             <type></type>
             <name>ForeachLoopBody</name>
             <anchorfile>qscxmldatamodel-foreachloopbody.html</anchorfile>
-            <anchor>ForeachLoopBody-1</anchor>
+            <anchor>ForeachLoopBody</anchor>
             <arglist>()</arglist>
         </member>
         <member kind="function" protection="public" virtualness="pure" static="no">
@@ -393,14 +460,14 @@
             <type></type>
             <name>QScxmlError</name>
             <anchorfile>qscxmlerror.html</anchorfile>
-            <anchor>QScxmlError-2</anchor>
+            <anchor>QScxmlError-1</anchor>
             <arglist>(const QScxmlError &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QScxmlError</name>
             <anchorfile>qscxmlerror.html</anchorfile>
-            <anchor>QScxmlError-1</anchor>
+            <anchor>QScxmlError-2</anchor>
             <arglist>(const QString &amp;fileName, int line, int column, const QString &amp;description)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -751,88 +818,6 @@
             <arglist></arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QScxmlExecutableContent</name>
-        <filename>qscxmlexecutablecontent.html</filename>
-        <class>QScxmlExecutableContent::AssignmentInfo</class>
-        <class>QScxmlExecutableContent::EvaluatorInfo</class>
-        <class>QScxmlExecutableContent::ForeachInfo</class>
-        <class>QScxmlExecutableContent::InvokeInfo</class>
-        <class>QScxmlExecutableContent::ParameterInfo</class>
-        <member kind="enumeration">
-            <name>anonymous</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>anonymous-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>NoContainer</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>anonymous-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>NoString</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>anonymous-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>NoInstruction</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>anonymous-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>NoEvaluator</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>anonymous-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="typedef" type="">
-            <name>ContainerId</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>ContainerId-typedef</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="typedef" type="">
-            <name>EvaluatorId</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>EvaluatorId-typedef</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="typedef" type="">
-            <name>InstructionId</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>InstructionId-typedef</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="typedef" type="">
-            <name>StringId</name>
-            <anchorfile>qscxmlexecutablecontent.html</anchorfile>
-            <anchor>StringId-typedef</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
-    <compound kind="class">
-        <name>QScxmlExecutableContent::AssignmentInfo</name>
-        <filename>qscxmlexecutablecontent-assignmentinfo.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QScxmlExecutableContent::EvaluatorInfo</name>
-        <filename>qscxmlexecutablecontent-evaluatorinfo.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QScxmlExecutableContent::ForeachInfo</name>
-        <filename>qscxmlexecutablecontent-foreachinfo.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QScxmlExecutableContent::InvokeInfo</name>
-        <filename>qscxmlexecutablecontent-invokeinfo.html</filename>
-    </compound>
-    <compound kind="class">
-        <name>QScxmlExecutableContent::ParameterInfo</name>
-        <filename>qscxmlexecutablecontent-parameterinfo.html</filename>
-    </compound>
     <compound kind="class">
         <name>QScxmlInvokableService</name>
         <filename>qscxmlinvokableservice.html</filename>
@@ -1088,7 +1073,7 @@
             <type>QMetaObject::Connection</type>
             <name>connectToEvent</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>connectToEvent-2</anchor>
+            <anchor>connectToEvent</anchor>
             <arglist>(const QString &amp;scxmlEventSpec, Functor &amp;&amp;functor, Qt::ConnectionType type)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1102,14 +1087,14 @@
             <type>QMetaObject::Connection</type>
             <name>connectToEvent</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>connectToEvent</anchor>
+            <anchor>connectToEvent-2</anchor>
             <arglist>(const QString &amp;scxmlEventSpec, const QObject *receiver, const char *method, Qt::ConnectionType type)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>QMetaObject::Connection</type>
             <name>connectToState</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>connectToState-2</anchor>
+            <anchor>connectToState</anchor>
             <arglist>(const QString &amp;scxmlStateName, Functor &amp;&amp;functor, Qt::ConnectionType type)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1123,7 +1108,7 @@
             <type>QMetaObject::Connection</type>
             <name>connectToState</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>connectToState</anchor>
+            <anchor>connectToState-2</anchor>
             <arglist>(const QString &amp;scxmlStateName, const QObject *receiver, const char *method, Qt::ConnectionType type)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -1158,14 +1143,14 @@
             <type>std::function&lt;void (bool)&gt;</type>
             <name>onEntry</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>onEntry-1</anchor>
+            <anchor>onEntry</anchor>
             <arglist>(bool)&gt; onEntry(Functor functor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>std::function&lt;void (bool)&gt;</type>
             <name>onEntry</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>onEntry</anchor>
+            <anchor>onEntry-1</anchor>
             <arglist>(bool)&gt; onEntry(const QObject *receiver, const char *method)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -1179,14 +1164,14 @@
             <type>std::function&lt;void (bool)&gt;</type>
             <name>onExit</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>onExit-1</anchor>
+            <anchor>onExit</anchor>
             <arglist>(bool)&gt; onExit(Functor functor)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
             <type>std::function&lt;void (bool)&gt;</type>
             <name>onExit</name>
             <anchorfile>qscxmlstatemachine.html</anchorfile>
-            <anchor>onExit</anchor>
+            <anchor>onExit-1</anchor>
             <arglist>(bool)&gt; onExit(const QObject *receiver, const char *method)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="yes">
@@ -1614,6 +1599,21 @@
             <anchor>stateMachineTable</anchor>
             <arglist>() const const = 0</arglist>
         </member>
+    </compound>
+    <compound kind="class">
+        <name>QtScxml.EventConnection</name>
+        <filename>qml-qtscxml-eventconnection.html</filename>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
+            <name>occurred</name>
+            <anchorfile>qml-qtscxml-eventconnection.html</anchorfile>
+            <anchor>occurred-signal</anchor>
+            <arglist>(event)</arglist>
+        </member>
+    </compound>
+    <compound kind="class">
+        <name>QtScxml.InvokedServices</name>
+        <filename>qml-qtscxml-invokedservices.html</filename>
     </compound>
     <compound kind="class">
         <name>QtScxml.ScxmlStateMachine</name>

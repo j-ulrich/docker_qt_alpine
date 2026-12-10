@@ -1,5 +1,151 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tagfile>
+    <compound kind="namespace">
+        <name>QWebSocketProtocol</name>
+        <filename>qwebsocketprotocol.html</filename>
+        <member kind="enumeration">
+            <name>CloseCode</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeNormal</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeGoingAway</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeProtocolError</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeDatatypeNotSupported</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeReserved1004</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeMissingStatusCode</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeAbnormalDisconnection</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeWrongDatatype</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodePolicyViolated</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeTooMuchData</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeMissingExtension</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeBadOperation</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>CloseCodeTlsHandshakeFailed</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>CloseCode-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumeration">
+            <name>Version</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+        </member>
+        <member kind="enumvalue">
+            <name>VersionUnknown</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Version0</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Version4</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Version5</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Version6</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Version7</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Version8</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>Version13</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+        <member kind="enumvalue">
+            <name>VersionLatest</name>
+            <anchorfile>qwebsocketprotocol.html</anchorfile>
+            <anchor>Version-enum</anchor>
+            <arglist></arglist>
+        </member>
+    </compound>
     <compound kind="class">
         <name>QMaskGenerator</name>
         <filename>qmaskgenerator.html</filename>
@@ -8,7 +154,7 @@
             <type></type>
             <name>QMaskGenerator</name>
             <anchorfile>qmaskgenerator.html</anchorfile>
-            <anchor>QMaskGenerator-1</anchor>
+            <anchor>QMaskGenerator</anchor>
             <arglist>(QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="pure" static="no">
@@ -41,7 +187,7 @@
             <type></type>
             <name>QWebSocket</name>
             <anchorfile>qwebsocket.html</anchorfile>
-            <anchor>QWebSocket-1</anchor>
+            <anchor>QWebSocket</anchor>
             <arglist>(const QString &amp;origin, QWebSocketProtocol::Version version, QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -209,28 +355,28 @@
             <type>void</type>
             <name>open</name>
             <anchorfile>qwebsocket.html</anchorfile>
-            <anchor>open-1</anchor>
+            <anchor>open</anchor>
             <arglist>(const QNetworkRequest &amp;request)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>open</name>
             <anchorfile>qwebsocket.html</anchorfile>
-            <anchor>open-3</anchor>
+            <anchor>open-2</anchor>
             <arglist>(const QNetworkRequest &amp;request, const QWebSocketHandshakeOptions &amp;options)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>open</name>
             <anchorfile>qwebsocket.html</anchorfile>
-            <anchor>open</anchor>
+            <anchor>open-1</anchor>
             <arglist>(const QUrl &amp;url)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>
             <name>open</name>
             <anchorfile>qwebsocket.html</anchorfile>
-            <anchor>open-2</anchor>
+            <anchor>open-3</anchor>
             <arglist>(const QUrl &amp;url, const QWebSocketHandshakeOptions &amp;options)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -584,21 +730,21 @@
             <type></type>
             <name>QWebSocketCorsAuthenticator</name>
             <anchorfile>qwebsocketcorsauthenticator.html</anchorfile>
-            <anchor>QWebSocketCorsAuthenticator-2</anchor>
+            <anchor>QWebSocketCorsAuthenticator</anchor>
             <arglist>(QWebSocketCorsAuthenticator &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QWebSocketCorsAuthenticator</name>
             <anchorfile>qwebsocketcorsauthenticator.html</anchorfile>
-            <anchor>QWebSocketCorsAuthenticator</anchor>
+            <anchor>QWebSocketCorsAuthenticator-1</anchor>
             <arglist>(const QString &amp;origin)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QWebSocketCorsAuthenticator</name>
             <anchorfile>qwebsocketcorsauthenticator.html</anchorfile>
-            <anchor>QWebSocketCorsAuthenticator-1</anchor>
+            <anchor>QWebSocketCorsAuthenticator-2</anchor>
             <arglist>(const QWebSocketCorsAuthenticator &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -665,14 +811,14 @@
             <type></type>
             <name>QWebSocketHandshakeOptions</name>
             <anchorfile>qwebsockethandshakeoptions.html</anchorfile>
-            <anchor>QWebSocketHandshakeOptions-2</anchor>
+            <anchor>QWebSocketHandshakeOptions-1</anchor>
             <arglist>(QWebSocketHandshakeOptions &amp;&amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
             <name>QWebSocketHandshakeOptions</name>
             <anchorfile>qwebsockethandshakeoptions.html</anchorfile>
-            <anchor>QWebSocketHandshakeOptions-1</anchor>
+            <anchor>QWebSocketHandshakeOptions-2</anchor>
             <arglist>(const QWebSocketHandshakeOptions &amp;other)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -711,152 +857,6 @@
             <arglist>() const const</arglist>
         </member>
     </compound>
-    <compound kind="namespace">
-        <name>QWebSocketProtocol</name>
-        <filename>qwebsocketprotocol.html</filename>
-        <member kind="enumeration">
-            <name>CloseCode</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeNormal</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeGoingAway</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeProtocolError</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeDatatypeNotSupported</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeReserved1004</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeMissingStatusCode</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeAbnormalDisconnection</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeWrongDatatype</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodePolicyViolated</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeTooMuchData</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeMissingExtension</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeBadOperation</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>CloseCodeTlsHandshakeFailed</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>CloseCode-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumeration">
-            <name>Version</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-        </member>
-        <member kind="enumvalue">
-            <name>VersionUnknown</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Version0</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Version4</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Version5</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Version6</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Version7</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Version8</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>Version13</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-        <member kind="enumvalue">
-            <name>VersionLatest</name>
-            <anchorfile>qwebsocketprotocol.html</anchorfile>
-            <anchor>Version-enum</anchor>
-            <arglist></arglist>
-        </member>
-    </compound>
     <compound kind="class">
         <name>QWebSocketServer</name>
         <filename>qwebsocketserver.html</filename>
@@ -889,7 +889,7 @@
             <type></type>
             <name>QWebSocketServer</name>
             <anchorfile>qwebsocketserver.html</anchorfile>
-            <anchor>QWebSocketServer-1</anchor>
+            <anchor>QWebSocketServer</anchor>
             <arglist>(const QString &amp;serverName, QWebSocketServer::SslMode secureMode, QObject *parent)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
@@ -1213,6 +1213,13 @@
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type></type>
+            <name>pong</name>
+            <anchorfile>qml-qtwebsockets-websocket.html</anchorfile>
+            <anchor>pong-signal</anchor>
+            <arglist>(quint64 elapsedTime, ArrayBuffer payload)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type></type>
             <name>statusChanged</name>
             <anchorfile>qml-qtwebsockets-websocket.html</anchorfile>
             <anchor>statusChanged-signal</anchor>
@@ -1224,6 +1231,20 @@
             <anchorfile>qml-qtwebsockets-websocket.html</anchorfile>
             <anchor>textMessageReceived-signal</anchor>
             <arglist>(QString message)</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>ping</name>
+            <anchorfile>qml-qtwebsockets-websocket.html</anchorfile>
+            <anchor>ping-method</anchor>
+            <arglist>()</arglist>
+        </member>
+        <member kind="function" protection="public" virtualness="non" static="no">
+            <type>void</type>
+            <name>ping</name>
+            <anchorfile>qml-qtwebsockets-websocket.html</anchorfile>
+            <anchor>ping-method</anchor>
+            <arglist>(ArrayBuffer payload)</arglist>
         </member>
         <member kind="function" protection="public" virtualness="non" static="no">
             <type>void</type>

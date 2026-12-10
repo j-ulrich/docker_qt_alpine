@@ -1,11 +1,11 @@
-# Dockerfile: Alpine Qt 6.6
+# Dockerfile: Alpine Qt 6.10
 
 Docker image for building and automated testing of Qt 6 applications.
 
 Image configuration:
-- Alpine 3.19
-- Python 3.11.6
-- Qt 6.6.1
+- Alpine 3.23
+- Python 3.12.16
+- Qt 6.10.1
 	- qmake6
 	- qt6-base-dev
 	- qt6-base-dev-tools
@@ -15,12 +15,12 @@ Image configuration:
 	- qt6-image-formats-plugins
 	- qt6-l10n-tools
 	- qt6-translations-l10n
-- GCC/G++ 13.2.1
-- CMake 3.27.8
-- Qbs 2.1.2 (default profile: qt-6)
-- Doxygen 1.9.8
-- coverxygen 1.8.1
-- gcovr 6.0
-- Tags files for Qt 6.6 (to link in Doxygen documentation)
-- OpenJDK 17 JRE
-- SonarQube Scanner 5.0.1.3006 (located at `/opt/sonar-scanner`)
+- GCC/G++ 15.2.0
+- CMake 4.1.3
+- Qbs 3.1.1 (default profile: qt-6)
+- Doxygen 1.13.2
+- coverxygen 1.8.2
+- gcovr 8.4
+- Tags files for Qt 6.10 (to link in Doxygen documentation)
+- OpenJDK 21 JRE
+- SonarQube Scanner 8.5.0.16571 (located at `/opt/sonar-scanner`)

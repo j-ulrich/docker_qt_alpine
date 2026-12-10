@@ -1,30 +1,32 @@
-FROM alpine:3.19
+FROM alpine:3.23
 
 RUN apk add --no-cache --update \
-            cmake=3.27.8-r0 \
-            g++ \
-            gcc \
-            make \
-            doxygen \
-            qt6-qtbase=6.6.1-r0 \
-            qt6-qtbase-dev=6.6.1-r0 \
-            qt6-qtdeclarative=6.6.1-r0 \
-            qt6-qtdeclarative-dev=6.6.1-r0 \
-            qt6-qtimageformats=6.6.1-r0 \
-            qt6-qtimageformats-dev=6.6.1-r0 \
-            qt6-qttools=6.6.1-r0 \
-            qt6-qttranslations=6.6.1-r0 \
-            python3 \
-            qbs \
-            openjdk17-jre-headless \
-            py3-pip \
-            gcovr \
-            curl \
-            unzip
+    cmake=4.1.3-r0 \
+    g++ \
+    gcc \
+    make \
+    doxygen \
+    qt6-qtbase=6.10.3-r0 \
+    qt6-qtbase-dev=6.10.3-r0 \
+    qt6-qtdeclarative=6.10.3-r0 \
+    qt6-qtdeclarative-dev=6.10.3-r0 \
+    qt6-qtimageformats=6.10.3-r0 \
+    qt6-qtimageformats-dev=6.10.3-r0 \
+    qt6-qttools=6.10.3-r0 \
+    qt6-qttranslations=6.10.3-r0 \
+    python3 \
+    qbs \
+    openjdk21-jre-headless \
+    py3-pip \
+    pipx \
+    gcovr \
+    curl \
+    unzip
 
 RUN python3 -m venv /venv \
- && source /venv/bin/activate \
- && pip3 install "coverxygen==1.8.1"
+    && source /venv/bin/activate \
+    && pip3 install "coverxygen==1.8.1" \
+    && pipx install "conan==2.35.0"
 
 ENV PATH=/venv/bin:$PATH \
     VIRTUAL_ENV=/venv
